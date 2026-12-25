@@ -43,6 +43,6 @@ HTML, CSS e JavaScript, empacotados em um app Android (WebView, Java). Design no
 - Testes com usuários
 
 ## Autoria
-**[Seu nome]** — [seu papel: ideia, design no Figma etc.]
+**[Maxwell Wilhames Araujo Lobato]**
 
 Desenvolvido com auxílio de IA (Claude).
